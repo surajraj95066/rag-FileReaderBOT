@@ -1,0 +1,13 @@
+streamlit==1.38.0
+langchain-core==0.3.30
+langchain==0.3.1
+langchain-community==0.3.1
+langchain-huggingface==0.1.0
+langchain-openai==0.3.1
+langchain-ollama==0.2.2
+transformers==4.46.0
+torch==2.5.1
+faiss-cpu==1.8.0
+sentence-transformers==3.1.1
+pypdf==5.1.0
+python-dotenv==1.0.1
