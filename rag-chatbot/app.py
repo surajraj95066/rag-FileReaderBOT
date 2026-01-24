@@ -1,7 +1,6 @@
 """
 RAG Document Chatbot - Professional Implementation
 Tech: LangChain + Ollama Phi3 + FAISS + Streamlit
-Author: TCS Prime Interview Project
 """
 
 import streamlit as st
@@ -251,3 +250,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
